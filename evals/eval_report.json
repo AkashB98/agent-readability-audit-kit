@@ -1,0 +1,72 @@
+{
+  "all_passed": true,
+  "case_count": 7,
+  "cases": [
+    {
+      "expected_failed": [
+        "extraction_yield"
+      ],
+      "fixture": "bad_extraction",
+      "got_failed": [
+        "extraction_yield"
+      ],
+      "passed": true
+    },
+    {
+      "expected_failed": [
+        "hidden_text"
+      ],
+      "fixture": "bad_hidden",
+      "got_failed": [
+        "hidden_text"
+      ],
+      "passed": true
+    },
+    {
+      "expected_failed": [
+        "injection_traps"
+      ],
+      "fixture": "bad_injection",
+      "got_failed": [
+        "injection_traps"
+      ],
+      "passed": true
+    },
+    {
+      "expected_failed": [
+        "semantic_landmarks"
+      ],
+      "fixture": "bad_semantics",
+      "got_failed": [
+        "semantic_landmarks"
+      ],
+      "passed": true
+    },
+    {
+      "expected_failed": [
+        "structured_data"
+      ],
+      "fixture": "bad_structured_data",
+      "got_failed": [
+        "structured_data"
+      ],
+      "passed": true
+    },
+    {
+      "expected_failed": [],
+      "fixture": "good_article",
+      "got_failed": [],
+      "passed": true
+    },
+    {
+      "expected_failed": [],
+      "fixture": "good_product",
+      "got_failed": [],
+      "passed": true
+    }
+  ],
+  "deterministic": true,
+  "failed": 0,
+  "passed": 7,
+  "suite": "agent-readability-audit-kit golden evals"
+}
